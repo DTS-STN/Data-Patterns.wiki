@@ -30,7 +30,7 @@ Leading up the the public release, with less than a week to go, we were told IT 
 
 If you look at the Data Patterns repository, you may notice, all we built was a static html site, where the only user interaction points are clicking links. So the risk profile of this site is very low, not to mention it's a prototype. We intended on using GitHub Pages as our hosting platform, which means if the hosting platform is compromised, it wouldn't be ESDC that is compromised, it's GitHub and Microsoft that get compromised. So using this platform, shouldn't increase our risk.
 
-Instead the pre-approved platform we had to go with meant containerizing our static site with docker, pushing the image to Azure Container Registry on ESDCs cloud tenant. Which then uses Helm to orchestrate a Kubernetes cluster that hosts and manages the docker image. We also then had to use TeamCity to manage the deployments into the ESDC cloud tenant. _**All for a static html site!**_
+Instead the pre-approved platform we chose to go with (**so we could release on time**) meant containerizing our static site with docker, pushing the image to Azure Container Registry on ESDCs cloud tenant. Which then uses Helm to orchestrate a Kubernetes cluster that hosts and manages the docker image. We also then had to use TeamCity to manage the deployments into the ESDC cloud tenant. _**All for a static html site!**_
 
 So this not only opened doors into that network, but now there are many additional components to secure that we are responsible for. That also, if compromised, could compromise ESDC and other applications. _Of course we did our due diligence to ensure this wouldn't happen, but it has added extra unnecessary risk._
 
