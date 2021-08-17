@@ -34,6 +34,6 @@ Instead the pre-approved platform we had to go with meant containerizing our sta
 
 So this not only opened doors into that network, but now there are many additional components to secure that we are responsible for. That also, if compromised, could compromise ESDC and other applications. _Of course we did our due diligence to ensure this wouldn't happen, but it has added extra unnecessary risk._
 
-What we also made note of is that IT Security didn't even run any security tests against this new environment. They only assessed the perceived risk and did not identify actual vulnerabilities or the "real risk" of releasing the site. We meet their checkbox, so they signed off on it.
+We also need to clearly make note of the fact that IT Security didn't not run any security tests against this site or environment. They only assessed the perceived risk and did not identify actual vulnerabilities or the "real risk" of releasing the site. We meet their checkbox, so they signed off on it. This means if we want to ensure we are releasing secure sites and applications, we need to do our own security testing.
 
 ## What Testing Should Look Like
