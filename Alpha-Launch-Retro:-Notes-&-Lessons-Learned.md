@@ -1,4 +1,4 @@
-# Data Patterns Alpha Launch Retro, Notes & Lessons Learned - Aug 16, 2021
+From Launch Retrospective on Aug 16, 2021
 
 > Table of Contents
 >
