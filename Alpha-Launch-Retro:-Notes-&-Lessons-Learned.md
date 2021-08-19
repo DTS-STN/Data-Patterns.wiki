@@ -34,6 +34,6 @@ Instead the pre-approved platform we chose to go with (**so we could release on 
 
 So this not only opened doors into that network, but now there are many additional components to secure that we are responsible for. That also, if compromised, could compromise ESDC and other applications. _Of course we did our due diligence to ensure this wouldn't happen, but it has added extra unnecessary risk._
 
-We also need to clearly make note of the fact that IT Security didn't not run any security tests against this site or environment. And by all accounts no assessment, perceived or actual, was done. We meet a checklist, so it was signed off on. This means if we want to ensure we are releasing secure sites and applications, we need to do our own security testing.
+We also need to clearly make note of the fact that IT Security didn't not run any security tests against this site or environment. And by all accounts no assessment, perceived or actual, was done. We meet a checklist, so it was signed off on. This means if we want to ensure we are releasing secure sites and applications, we need to do our own security assessment for risk, and test appropriately for the level of risk.
 
 ## What Testing Should Look Like
