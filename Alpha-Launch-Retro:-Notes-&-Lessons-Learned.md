@@ -31,6 +31,24 @@ For example, if we take the time to regularly check in with accessibility audits
 
 ## Path to Open Source
 
+One of our goals for the Alpha launch was to be fully open-source from day one. After researching different licenses and their requirements we decided to go with the combination of:
+
+* Crown Copyright (current, standard practice for anything government-related)
+* Open Government Licence - Canada (to cover our content)
+* MIT Licence (to cover our code)
+
+Getting approval to go open-source, however, flung us down some surprising rabbit-holes! 
+While Treasury Board Secretariat policies support an open by default approach, there are still many formal and informal barriers to working and releasing in the open within government. Right now, there is a lot of conflicting guidance on the steps to make a product open-source at ESDC and experiences of how to actually make it happen. 
+
+TBS policies and papers state that each ministry or department should have their own Open-Source Software framework.
+ESDC has an OSS Management Framework, but it ironically isn't very open - it's available on our intranet and many of the links/flows are broken. Within the OSS Management Framework there are approval processes for contributing to existing or external OSS and processes for applying OSS licenses to software developed with ESDC. 
+
+The latter process includes opening a National Service Desk Ticket (couldn't find how to request this service), filling out an MOU (had to dig up separately on Sharepoint), and securing approvals from an intellectual property authority as well as the relevant Director General. These are among other optional steps such as getting Legal review.
+
+Simultaneously, teams have developed their own practices in response to friction-full user experience and lack of clarity around who is responsible for each step. The form and process the OSS Framework suggested completing was entirely different from ones which other teams suggested when asked.
+
+In the end, we followed the lead of other DECD and ESDC Developer Experience projects and requested approval only from our Director General given the low-risk nature of our prototype. They agreed and we published our licenses in time for launch!
+
 ## Excessive Environment, Not Security
 
 Leading up the the public release, with less than a week to go, we were told IT Security would not approve the platform we chose to host the site on; not because it was unsecure, but because ESDC doesn't own it. There are a few reasons behind this that are not clear on the surface, but they also are not part of the learnings we want to capture here. We were ultimately left to make a choice, either push back and have IT Security properly assess an appropriate hosting platform for the solution (which would likely take months), or change to a hosting platform that was on a pre-approved list. Now that wouldn't be all that bad if changing a pre-approve hosting platform actually made the site and our network more secure, but it did the opposite by creating more decencies and increasing the security risk profile.
@@ -44,3 +62,5 @@ So this not only opened doors into that network, but now there are many addition
 We also need to clearly make note of the fact that IT Security didn't not run any security tests against this site or environment. And by all accounts no assessment, perceived or actual, was done. We meet a checklist, so it was signed off on. This means if we want to ensure we are releasing secure sites and applications, we need to do our own security assessment for risk, and test appropriately for the level of risk.
 
 ## What Testing Should Look Like
+
+_Coming soon_
