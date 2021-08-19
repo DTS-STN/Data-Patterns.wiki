@@ -45,7 +45,7 @@ ESDC has an OSS Management Framework, but it ironically isn't very open - it's a
 
 The latter process includes opening a National Service Desk Ticket (couldn't find how to request this service), filling out an MOU (had to dig up separately on Sharepoint), and securing approvals from an intellectual property authority as well as the relevant Director General. These are among other optional steps such as getting Legal review.
 
-Simultaneously, teams have developed their own practices in response to friction-full user experience and lack of clarity around who is responsible for each step. The form and process the OSS Framework suggested completing was entirely different from ones which other teams suggested when asked.
+Simultaneously, teams have developed their own practices in response to the friction-full user experience and lack of clarity around who is responsible for each step within these Frameworks. As a result, the form and process the OSS Framework suggested completing was entirely different from ones which other teams suggested when asked.
 
 In the end, we followed the lead of other DECD and ESDC Developer Experience projects and requested approval only from our Director General given the low-risk nature of our prototype. They agreed and we published our licenses in time for launch!
 
